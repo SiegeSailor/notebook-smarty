@@ -2,27 +2,29 @@
 
 [![Continuous Delivery](https://github.com/SiegeSailor/notebook-smarty/actions/workflows/continuous-delivery.yml/badge.svg)](https://github.com/SiegeSailor/notebook-smarty/actions/workflows/continuous-delivery.yml)
 
-This repository contains Jupyter Notebooks that use the [Smarty Cloud API](https://www.smarty.com/docs/cloud) for various common tasks. Each notebook is designed to be self-contained and easy to use:
+This repository contains Jupyter Notebooks that use the [Smarty Cloud API](https://www.smarty.com/docs/cloud) for various common tasks.
+
+## Overview
+
+Each notebook is designed to be self-contained and easy to use:
 
 - [x] Fetch U.S. ZIP+4 Code by Address
 - [ ] Fetch U.S. Enriched Address by Address
 - [ ] Fetch International Postal Code by Address
 
-## Using the Notebooks
+## Installation
 
-You can access the notebooks directly on [GitHub.dev](https://github.dev/SiegeSailor/notebook-smarty), or other means of accessing Jupyter Notebooks, such as such as [GitHub Codespaces](https://github.blog/changelog/2022-11-09-using-codespaces-with-jupyterlab-public-beta/) or [Google Colab](https://colab.google/). You can also clone this project to your local machine and follow the [Setting Up a Local Environment](#setting-up-a-local-environment) section below to run the notebooks locally.
+Follow these steps to run the notebooks on your machine. Nothing needs installing to use them [online](#usage).
 
-### Setting Up a Local Environment
+### Prerequisites
 
-Follow the steps below to set up your local environment for development.
-
-#### Prerequisites
+Required software for running the notebooks locally:
 
 - [`pyenv`](https://github.com/pyenv/pyenv): 2.6.5
 - [`pyenv-virtualenv`](https://github.com/pyenv/pyenv-virtualenv): 1.2.4
 - [`poetry`](https://python-poetry.org/): 2.2.1
 
-> [!Tip]
+> [!tip]
 > You can add the following to your shell configuration file to automatically initialize and set up auto-completion:
 >
 > ```shell
@@ -37,7 +39,7 @@ Follow the steps below to set up your local environment for development.
 > autoload -Uz compinit && compinit
 > ```
 
-#### Setting Up a Virtual Environment
+### Setting Up a Virtual Environment
 
 Create a virtual environment for the project:
 
@@ -47,13 +49,13 @@ pyenv virtualenv 3.11.13 smarty-notebook-collection
 pyenv activate smarty-notebook-collection
 ```
 
-> [!Tip]
+> [!tip]
 > You can use `pyenv local smarty-notebook-collection` to set the virtual environment for the current directory.
 
-> [!Tip]
+> [!tip]
 > You can use `pyenv uninstall smarty-notebook-collection` to remove the virtual environment.
 
-#### Installing Dependencies
+### Installing Dependencies
 
 To install the required dependencies, run the following command:
 
@@ -61,7 +63,7 @@ To install the required dependencies, run the following command:
 poetry install --without dev
 ```
 
-#### Verifying the Installation
+### Verifying the Installation
 
 `pyenv version` should show output similar to the following:
 
@@ -104,10 +106,10 @@ tzdata             2025.2      Provider of IANA time zone data
 urllib3            2.5.0       HTTP library with thread-safe connection pooling, file post, and more.
 ```
 
-> [!Tip]
+> [!tip]
 > If you are using VS Code and you don't see the installed packages in the selected interpreter, you may need to restart VS Code. See [VSCode Python Issue#16232](https://github.com/microsoft/vscode-python/issues/16232) for more details.
 
-#### Supplying Smarty API Credentials
+### Supplying Smarty API Credentials
 
 To use the Smarty API, you need to provide your [Key Pairs](https://www.smarty.com/docs/cloud/authentication#keypairs). You can do this by creating a `.env` file with the following environment variables:
 
@@ -116,6 +118,23 @@ SMARTY_AUTH_ID="<smarty_auth_id>"
 SMARTY_AUTH_TOKEN="<smarty_auth_token>"
 ```
 
-> [!Note]
+> [!note]
 > You can obtain a free Smarty account and generate key pairs at [Smarty Sign Up](https://www.smarty.com/signup). You will see **API Keys** under your account dashboard. See the screenshot for _Smarty - Account - Dashboard - API Keys - Secret Keys_:
 > ![Smarty - Account - Dashboard - API Keys - Secret Keys](./images/smarty-account-dashboard-api_keys-secret_keys.png)
+
+## Usage
+
+You can access the notebooks directly on [GitHub.dev](https://github.dev/SiegeSailor/notebook-smarty), or other means of accessing Jupyter Notebooks, such as [GitHub Codespaces](https://github.blog/changelog/2022-11-09-using-codespaces-with-jupyterlab-public-beta/) or [Google Colab](https://colab.google/). You can also clone this project to your local machine and follow [Installation](#installation) to run the notebooks locally.
+
+## Documentation
+
+These documents cover everything beyond running a notebook:
+
+- [`CONTRIBUTING.md`](./.github/CONTRIBUTING.md): How to work on the notebooks and release them
+- [`GOVERNANCE.md`](./.github/GOVERNANCE.md): How decisions are made
+- [`SECURITY.md`](./.github/SECURITY.md): How to report a vulnerability
+- [`SUPPORT.md`](./.github/SUPPORT.md): Where to get help
+
+## License
+
+This repository is released under the [Apache 2.0](./LICENSE.md) license.
