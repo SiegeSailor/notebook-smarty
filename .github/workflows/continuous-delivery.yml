@@ -39,7 +39,7 @@ jobs:
         uses: actions/setup-python@v6.0.0
         if: github.event_name == 'pull_request'
         with:
-          python-version: 3.11.13
+          python-version: "3.11"
 
       - name: Setup | Install Commitlint
         if: github.event_name == 'pull_request'
