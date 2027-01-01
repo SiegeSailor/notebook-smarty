@@ -1,14 +1,17 @@
-## Summary
+# Summary
 
-<!-- Please provide a brief summary of the changes made in this pull request. -->
+<!-- Please provide a short summary of the changes made in this PR. -->
 
-### Changes
+### Important Details
 
-<!-- Use bullet points to describe the changes made in this pull request. -->
+<!-- Use bullet points to include important details. -->
 
-### Checklist
+- Issue(s) Closed: Closes <!-- Reference the issue number that was closed by this PR. -->
 
-- [ ] Use a [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) style title
-- [ ] Add corresponding reviewers and assignees
-- [ ] Add relevant labels
-- [ ] Mention relevant issues in [Summary](#summary) using [Keywords](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)
+## Checklist
+
+<!-- Fill x for fulfilled, ~ for unapplicable tasks. -->
+
+- [ ] Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) format for the PR title
+- [ ] Read and follow [CONTRIBUTING.md](https://github.com/SiegeSailor/notebook-smarty?tab=contributing-ov-file)
+- [ ] Link to at least one related issue (create one if none exist)
